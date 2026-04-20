@@ -1,0 +1,127 @@
+<circuit version="1.1.0-SR2" rev="260312" stepSize="1000000" stepsPS="1000000" NLsteps="100000" reaStep="1000000" animate="0" >
+
+<item itemtype="LDR" CircId="LDR-1" mainComp="false" Show_id="false" Show_Val="false" Pos="-760,-12" rotation="90" hflip="1" vflip="1" label="LDR-1" idLabPos="-16,-24" labelrot="0" valLabPos="-16,30" valLabRot="0" Lux="937 Lux" Min_Lux="0 Lux" Max_Lux="1000 Lux" Dial_Step="0 Lux" Gamma="0.8582" R1="127410 Ω" Slider="false" Scale="1" />
+
+<item itemtype="LDR" CircId="LDR-2" mainComp="false" Show_id="false" Show_Val="false" Pos="-760,148" rotation="450" hflip="1" vflip="1" label="LDR-2" idLabPos="-16,-24" labelrot="0" valLabPos="-16,30" valLabRot="0" Lux="323 Lux" Min_Lux="0 Lux" Max_Lux="1000 Lux" Dial_Step="0 Lux" Gamma="0.8582" R1="127410 Ω" Slider="false" Scale="1" />
+
+<item itemtype="Probe" CircId="Probe-7" mainComp="false" Show_id="false" Show_Val="true" Pos="-532,36" rotation="-45" hflip="1" vflip="1" label="Probe-7" idLabPos="16,-16" labelrot="45" valLabPos="16,0" valLabRot="45" ShowVolt="true" Threshold="3.5 V" />
+
+<item itemtype="Fixed Voltage" CircId="Fixed Voltage-8" mainComp="false" Show_id="false" Show_Val="false" Pos="-880,-132" rotation="0" hflip="1" vflip="1" label="Fixed Voltage-8" idLabPos="-64,-24" labelrot="0" valLabPos="-16,8" valLabRot="0" Voltage="5 V" Out="true" />
+
+<item itemtype="Mosfet" CircId="Mosfet-14" mainComp="false" Show_id="false" Show_Val="false" Pos="-252,-108" rotation="0" hflip="1" vflip="1" label="Mosfet-14" idLabPos="18,0" labelrot="0" valLabPos="-16,20" valLabRot="0" P_Channel="false" Depletion="false" RDSon="1 Ω" Threshold="3 V" />
+
+<item itemtype="Voltage Source" CircId="Voltage Source-16" mainComp="false" ShowProp="MaxValue" Show_id="false" Show_Val="true" Pos="-656,-40" rotation="0" hflip="1" vflip="1" label="Voltage Source-16" idLabPos="-32,-48" labelrot="0" valLabPos="-8,30" valLabRot="0" Running="true" Value_Volt="6.636 V" MaxValue="12 V" MinValue="0 V" />
+
+<item itemtype="Voltage Source" CircId="Voltage Source-17" mainComp="false" ShowProp="MaxValue" Show_id="false" Show_Val="true" Pos="-672,100" rotation="0" hflip="1" vflip="1" label="Voltage Source-17" idLabPos="-32,-48" labelrot="0" valLabPos="-8,30" valLabRot="0" Running="true" Value_Volt="5.268 V" MaxValue="12 V" MinValue="0 V" />
+
+<item itemtype="DcMotor" CircId="DcMotor-21" mainComp="false" Show_id="true" Show_Val="false" Pos="-320,-40" rotation="0" hflip="1" vflip="1" label="DcMotor-21" idLabPos="-22,-48" labelrot="0" valLabPos="-14,36" valLabRot="0" RPM_Nominal="60 _RPM" Volt_Nominal="5 V" Resistance="100 Ω" />
+
+<item itemtype="opAmp" CircId="opAmp-23" mainComp="false" Show_id="false" Show_Val="false" Pos="-580,16" rotation="0" hflip="1" vflip="1" label="opAmp-23" idLabPos="-16,-32" labelrot="0" valLabPos="-16,20" valLabRot="0" Gain="1000" Out_Imped="1e-09 Ω" Power_Pins="false" Switch_Pins="false" Volt_Pos="5 V" Volt_Neg="0 V" />
+
+<item itemtype="opAmp" CircId="opAmp-24" mainComp="false" Show_id="false" Show_Val="false" Pos="-588,108" rotation="0" hflip="1" vflip="1" label="opAmp-24" idLabPos="-16,-32" labelrot="0" valLabPos="-16,20" valLabRot="0" Gain="1000" Out_Imped="1e-09 Ω" Power_Pins="false" Switch_Pins="false" Volt_Pos="5 V" Volt_Neg="0 V" />
+
+<item itemtype="Mosfet" CircId="Mosfet-25" mainComp="false" Show_id="false" Show_Val="false" Pos="-240,152" rotation="0" hflip="1" vflip="1" label="Mosfet-25" idLabPos="18,0" labelrot="0" valLabPos="-16,20" valLabRot="0" P_Channel="false" Depletion="false" RDSon="1 Ω" Threshold="3 V" />
+
+<item itemtype="Mosfet" CircId="Mosfet-26" mainComp="false" Show_id="false" Show_Val="false" Pos="-368,148" rotation="0" hflip="1" vflip="1" label="Mosfet-26" idLabPos="18,0" labelrot="0" valLabPos="-16,20" valLabRot="0" P_Channel="false" Depletion="false" RDSon="1 Ω" Threshold="3 V" />
+
+<item itemtype="Mosfet" CircId="Mosfet-27" mainComp="false" Show_id="false" Show_Val="false" Pos="-380,-100" rotation="0" hflip="1" vflip="1" label="Mosfet-27" idLabPos="18,0" labelrot="0" valLabPos="-16,20" valLabRot="0" P_Channel="false" Depletion="false" RDSon="1 Ω" Threshold="3 V" />
+
+<item itemtype="Fixed Voltage" CircId="Fixed Voltage-43" mainComp="false" Show_id="false" Show_Val="false" Pos="-424,-100" rotation="0" hflip="1" vflip="1" label="Fixed Voltage-43" idLabPos="-64,-24" labelrot="0" valLabPos="-16,8" valLabRot="0" Voltage="5 V" Out="true" />
+
+<item itemtype="Fixed Voltage" CircId="Fixed Voltage-45" mainComp="false" Show_id="false" Show_Val="false" Pos="-292,-100" rotation="0" hflip="1" vflip="1" label="Fixed Voltage-45" idLabPos="-64,-24" labelrot="0" valLabPos="-16,8" valLabRot="0" Voltage="5 V" Out="false" />
+
+<item itemtype="Fixed Voltage" CircId="Fixed Voltage-46" mainComp="false" Show_id="false" Show_Val="false" Pos="-288,152" rotation="0" hflip="1" vflip="1" label="Fixed Voltage-46" idLabPos="-64,-24" labelrot="0" valLabPos="-16,8" valLabRot="0" Voltage="5 V" Out="false" />
+
+<item itemtype="Fixed Voltage" CircId="Fixed Voltage-47" mainComp="false" Show_id="false" Show_Val="false" Pos="-416,148" rotation="0" hflip="1" vflip="1" label="Fixed Voltage-47" idLabPos="-64,-24" labelrot="0" valLabPos="-16,8" valLabRot="0" Voltage="5 V" Out="false" />
+
+<item itemtype="Ground" CircId="Ground-49" mainComp="false" Show_id="false" Show_Val="false" Pos="-316,256" rotation="0" hflip="1" vflip="1" label="Ground-49" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="Node" CircId="Node-31" mainComp="false" Pos="-760,56" />
+
+<item itemtype="Node" CircId="Node-34" mainComp="false" Pos="-612,56" />
+
+<item itemtype="Node" CircId="Node-35" mainComp="false" Pos="-612,48" />
+
+<item itemtype="Node" CircId="Node-36" mainComp="false" Pos="-360,224" />
+
+<item itemtype="Node" CircId="Node-38" mainComp="false" Pos="-244,-40" />
+
+<item itemtype="Node" CircId="Node-40" mainComp="false" Pos="-760,-132" />
+
+<item itemtype="Node" CircId="Node-41" mainComp="false" Pos="-308,-132" />
+
+<item itemtype="Node" CircId="Node-42" mainComp="false" Pos="-360,-16" />
+
+<item itemtype="Node" CircId="Node-50" mainComp="false" Pos="-320,224" />
+
+<item itemtype="Node" CircId="Node-54" mainComp="false" Pos="-384,148" />
+
+<item itemtype="Node" CircId="Node-55" mainComp="false" Pos="-256,152" />
+
+<item itemtype="Connector" uid="Connector-3" startpinid="Voltage Source-16-outPin" endpinid="opAmp-23-inputNinv" pointList="-628,-24,-616,-24,-616,8,-604,8" />
+
+<item itemtype="Connector" uid="Connector-4" startpinid="Voltage Source-17-outPin" endpinid="opAmp-24-inputInv" pointList="-644,116,-612,116" />
+
+<item itemtype="Connector" uid="Connector-19" startpinid="Node-31-2" endpinid="LDR-2-lPin" pointList="-760,56,-760,132" />
+
+<item itemtype="Connector" uid="Connector-26" startpinid="LDR-1-rPin" endpinid="Node-31-0" pointList="-760,4,-760,28,-756,28,-756,56,-760,56" />
+
+<item itemtype="Connector" uid="Connector-28" startpinid="Node-31-1" endpinid="Node-34-0" pointList="-760,56,-612,56" />
+
+<item itemtype="Connector" uid="Connector-29" startpinid="Node-34-2" endpinid="opAmp-24-inputNinv" pointList="-612,56,-612,100" />
+
+<item itemtype="Connector" uid="Connector-31" startpinid="Node-35-1" endpinid="Probe-7-inpin" pointList="-612,48,-548,48,-548,52" />
+
+<item itemtype="Connector" uid="Connector-32" startpinid="opAmp-23-inputInv" endpinid="Node-35-0" pointList="-604,24,-612,24,-612,48" />
+
+<item itemtype="Connector" uid="Connector-33" startpinid="Node-35-2" endpinid="Node-34-1" pointList="-612,48,-612,56" />
+
+<item itemtype="Connector" uid="Connector-39" startpinid="Mosfet-26-Sour" endpinid="Node-36-1" pointList="-360,164,-360,224" />
+
+<item itemtype="Connector" uid="Connector-40" startpinid="LDR-2-rPin" endpinid="Node-36-0" pointList="-760,164,-760,224,-360,224" />
+
+<item itemtype="Connector" uid="Connector-48" startpinid="Mosfet-14-Sour" endpinid="Node-38-1" pointList="-244,-92,-244,-40" />
+
+<item itemtype="Connector" uid="Connector-49" startpinid="DcMotor-21-rPin" endpinid="Node-38-0" pointList="-280,-40,-244,-40" />
+
+<item itemtype="Connector" uid="Connector-50" startpinid="Node-38-2" endpinid="Mosfet-25-Dren" pointList="-244,-40,-232,-40,-232,136" />
+
+<item itemtype="Connector" uid="Connector-56" startpinid="Fixed Voltage-8-outnod" endpinid="Node-40-0" pointList="-864,-132,-760,-132" />
+
+<item itemtype="Connector" uid="Connector-57" startpinid="Node-40-2" endpinid="LDR-1-lPin" pointList="-760,-132,-760,-28" />
+
+<item itemtype="Connector" uid="Connector-58" startpinid="Mosfet-27-Dren" endpinid="Node-41-1" pointList="-372,-116,-308,-116,-308,-132" />
+
+<item itemtype="Connector" uid="Connector-59" startpinid="Node-40-1" endpinid="Node-41-0" pointList="-760,-132,-308,-132" />
+
+<item itemtype="Connector" uid="Connector-60" startpinid="Node-41-2" endpinid="Mosfet-14-Dren" pointList="-308,-132,-244,-132,-244,-124" />
+
+<item itemtype="Connector" uid="Connector-61" startpinid="Mosfet-27-Sour" endpinid="Node-42-1" pointList="-372,-84,-372,-16,-360,-16" />
+
+<item itemtype="Connector" uid="Connector-62" startpinid="DcMotor-21-lPin" endpinid="Node-42-0" pointList="-360,-40,-360,-16" />
+
+<item itemtype="Connector" uid="Connector-63" startpinid="Node-42-2" endpinid="Mosfet-26-Dren" pointList="-360,-16,-360,132" />
+
+<item itemtype="Connector" uid="Connector-68" startpinid="Ground-49-Gnd" endpinid="Node-50-1" pointList="-316,240,-316,224,-320,224" />
+
+<item itemtype="Connector" uid="Connector-69" startpinid="Node-36-2" endpinid="Node-50-0" pointList="-360,224,-320,224" />
+
+<item itemtype="Connector" uid="Connector-70" startpinid="Node-50-2" endpinid="Mosfet-25-Sour" pointList="-320,224,-232,224,-232,168" />
+
+<item itemtype="Connector" uid="Connector-71" startpinid="Fixed Voltage-43-outnod" endpinid="Mosfet-27-Gate" pointList="-408,-100,-396,-100" />
+
+<item itemtype="Connector" uid="Connector-72" startpinid="Fixed Voltage-45-outnod" endpinid="Mosfet-14-Gate" pointList="-276,-100,-268,-100,-268,-108" />
+
+<item itemtype="Connector" uid="Connector-86" startpinid="Fixed Voltage-47-outnod" endpinid="Node-54-1" pointList="-400,148,-384,148" />
+
+<item itemtype="Connector" uid="Connector-87" startpinid="Mosfet-26-Gate" endpinid="Node-54-0" pointList="-384,148,-384,148" />
+
+<item itemtype="Connector" uid="Connector-88" startpinid="Node-54-2" endpinid="opAmp-24-output" pointList="-384,148,-384,108,-564,108" />
+
+<item itemtype="Connector" uid="Connector-89" startpinid="Fixed Voltage-46-outnod" endpinid="Node-55-1" pointList="-272,152,-256,152" />
+
+<item itemtype="Connector" uid="Connector-90" startpinid="opAmp-23-output" endpinid="Node-55-0" pointList="-556,16,-256,16,-256,152" />
+
+<item itemtype="Connector" uid="Connector-91" startpinid="Node-55-2" endpinid="Mosfet-25-Gate" pointList="-256,152,-256,152" />
+
+</circuit>
